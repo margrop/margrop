@@ -1,68 +1,103 @@
 # Margrop
 
-**AI Platform & Distributed Systems Engineer** · Shanghai · [blog.margrop.net](https://blog.margrop.net)
+**Backend & Platform Architect | Distributed Systems | AI Engineering**
 
-我关注把模型、Agent、设备和分布式基础设施做成可运行、可观测、可恢复的系统；业余时间把这些能力落到家庭场景里，做成开箱即用的自托管工具。
+Shanghai · [Blog](https://blog.margrop.net) · [Technical Portfolio](https://blog.margrop.net/career/)
 
-## Focus
+Backend engineer and platform architect with 14+ years of software engineering experience. Former Huawei engineer, ACM/ICPC Regional Silver Medalist, and Software Engineering graduate from Huazhong University of Science and Technology.
 
-- Robotics cloud platforms and device-facing distributed systems
-- Model gateway、Agent runtime、memory、evaluation and cost control
-- WebSocket/streaming workflows、observability and reliability engineering
-- Self-hosted apps for family learning and smart home（Home Assistant）
+I build reliable distributed systems, developer platforms, and AI-powered applications — from architecture and implementation to deployment, observability, and continuous delivery.
 
-## Now Building
+## About Me
 
-### [`wrong-notebook`](https://github.com/margrop/wrong-notebook) · 智能错题本
+- 14+ years of software engineering experience, with a focus on backend systems and platform architecture.
+- Production experience in robotics cloud platforms supporting tens of thousands of devices.
+- Experienced in OpenAPI platforms, distributed scheduling, device communication, messaging systems, and reliability engineering.
+- Hands-on with Java, Go, cloud-native infrastructure, and AI-native development workflows.
+- Open-source maintainer and independent product builder.
 
-[![Stars](https://img.shields.io/github/stars/margrop/wrong-notebook?logo=github)](https://github.com/margrop/wrong-notebook/stargazers) [![Release](https://img.shields.io/github/v/release/margrop/wrong-notebook?include_prereleases)](https://github.com/margrop/wrong-notebook/releases) [![npm downloads](https://img.shields.io/npm/d18m/wrong-notebook?label=npm%20downloads&logo=npm)](https://www.npmjs.com/package/wrong-notebook)
+## Technical Focus
 
-AI 错题本：拍照识题、解答、知识点标签、举一反三、组卷打印与掌握度跟踪。Fork 自 [`wttwins/wrong-notebook`](https://github.com/wttwins/wrong-notebook)，在此基础上持续迭代：
+| Domain | Technologies & Interests |
+|---|---|
+| Backend Engineering | Java, Go, Spring Boot, gRPC |
+| Distributed Systems | Kafka, Redis, MySQL, MQTT, Event-driven Architecture |
+| Platform Engineering | OpenAPI, Task Scheduling, Service Governance |
+| Cloud Native | Kubernetes, Docker, Istio, CI/CD |
+| Observability | Prometheus, Grafana, Loki, Reliability Engineering |
+| AI Engineering | LLM Gateway, Agent, MCP, Multi-model Integration |
+| AI Coding | Claude Code, Codex, Context Management, Automated Testing |
 
-- 多 AI 提供商（Gemini / OpenAI / Azure / Anthropic，以及 MiniMax、GLM、DeepSeek、Kimi 等国产模型），支持 MiniMax 免费账号 OAuth 登录
-- 多平台安装：Docker（amd64 / arm64）、npm、Windows / macOS / Linux 桌面版、飞牛OS、Android 单机版与客户端版
-- Vitest + Playwright E2E + CodeQL 的 CI，预览版 / 正式版分级发布
+## Featured Projects
 
-[项目主页](https://blog.margrop.net/wrong-notebook-github-pages/) · [在线演示](https://wrong-notebook-demo.vercel.app) · [介绍文章](https://blog.margrop.net/post/wrong-notebook-ai-family-learning/)
+### [wrong-notebook](https://github.com/margrop/wrong-notebook) — AI-powered Learning Platform
 
-### Home Assistant 集成
+[![Stars](https://img.shields.io/github/stars/margrop/wrong-notebook?logo=github)](https://github.com/margrop/wrong-notebook/stargazers)
+[![Release](https://img.shields.io/github/v/release/margrop/wrong-notebook?include_prereleases)](https://github.com/margrop/wrong-notebook/releases)
+[![npm downloads](https://img.shields.io/npm/d18m/wrong-notebook?label=npm%20downloads&logo=npm)](https://www.npmjs.com/package/wrong-notebook)
 
-- [`ha-china-mobile`](https://github.com/margrop/ha-china-mobile)：中国移动集成，只读获取话费余额、本月消费、套餐流量和积分
-- [`telecom-phone-device-id-tools`](https://github.com/margrop/telecom-phone-device-id-tools)：本地运行的中国电信 DeviceId 授权工具，解决 `china_telecom` 集成登录返回 3006「设备未信任」的问题；仅直连官方接口，凭证不落盘
+An AI-powered, self-hosted learning platform for question recognition, explanations, knowledge tagging, practice generation, and learning progress tracking.
 
-## Selected Work
+智能错题本：从拍照识题、AI 讲解、知识点管理，到举一反三、组卷打印和掌握度跟踪的完整学习闭环。
 
-### [`coding-plan-dashboard`](https://github.com/margrop/coding-plan-dashboard)
+Forked from [wttwins/wrong-notebook](https://github.com/wttwins/wrong-notebook), with extensive ongoing development and maintenance.
 
-Self-hosted quota and cost dashboard for AI coding plans（Codex、Volcengine、Kimi、LongCat、Qianwen、Google AI），with Docker deployment and provider adapters.
+Engineering highlights:
 
-### [`ai-video-studio`](https://github.com/margrop/ai-video-studio)
+- Multi-provider AI integration, supporting international and domestic LLM providers.
+- AI-powered question recognition, structured output, SVG animations, and TTS explanations.
+- Cross-platform delivery: Docker, npm, Windows, macOS, Linux, Android, and NAS platforms.
+- Automated testing with Vitest and Playwright, security scanning with CodeQL, and continuous release workflows.
+- Continuous product iteration driven by real-world usage and community feedback.
 
-Provider-neutral AI content pipeline with planning、queue、worker recovery、MCP、TTS、storage、rate limiting and cost boundaries.
+[Project Website](https://wrong-notebook.margrop.net/) · [Live Demo](https://wrong-notebook-demo.margrop.net) · [Releases](https://github.com/margrop/wrong-notebook/releases)
 
-### [`margrop-labs`](https://github.com/margrop/margrop-labs)
+### [coding-plan-dashboard](https://github.com/margrop/coding-plan-dashboard)
 
-Reproducible engineering labs for incident diagnosis、metrics、logs、token workflows and safe local experiments.
+Self-hosted quota and cost dashboard for AI coding plans, featuring provider adapters, usage monitoring, and Docker deployment.
 
-## Account Note
+### [ai-video-studio](https://github.com/margrop/ai-video-studio)
 
-`XingP14` is my second GitHub account.
+Provider-neutral AI content pipeline with planning, task queues, worker recovery, MCP, TTS, storage, rate limiting, and cost boundaries.
 
-Projects maintained there are linked as second-account work, not presented as `margrop` originals.
+### [margrop-labs](https://github.com/margrop/margrop-labs)
 
-- [`woclaw`](https://github.com/XingP14/woclaw)：WebSocket relay hub for OpenClaw multi-agent communication
-- [`llm-benchmark`](https://github.com/XingP14/llm-benchmark)：Local LLM benchmarking across multiple models and providers
-- [`openclaw-config-doctor`](https://github.com/XingP14/openclaw-config-doctor)：Diagnose and fix common OpenClaw configuration problems
+Reproducible engineering experiments covering incident diagnosis, observability, metrics, logs, and AI infrastructure.
 
-`XingP14/claude-code` is not included in the selected work list or job-search portfolio.
+## AI-Native Software Engineering
+
+I actively explore how AI can improve the complete software engineering lifecycle:
+
+- Requirements analysis and architecture design.
+- Context management and task decomposition.
+- AI-assisted implementation and refactoring.
+- Automated testing, code review, and security validation.
+- CI/CD, release management, and continuous improvement.
+
+AI accelerates implementation. Engineering judgment, architecture, security, and quality remain essential.
+
+## Self-hosted & Home Automation
+
+- [ha-china-mobile](https://github.com/margrop/ha-china-mobile) — Home Assistant integration for China Mobile account information.
+- [telecom-phone-device-id-tools](https://github.com/margrop/telecom-phone-device-id-tools) — Local device authorization tooling for China Telecom.
+
+## Additional Projects
+
+Projects maintained under my second GitHub account, [XingP14](https://github.com/XingP14):
+
+- [woclaw](https://github.com/XingP14/woclaw) — WebSocket relay hub for OpenClaw multi-agent communication.
+- [llm-benchmark](https://github.com/XingP14/llm-benchmark) — Local LLM benchmarking across models and providers.
+- [openclaw-config-doctor](https://github.com/XingP14/openclaw-config-doctor) — OpenClaw configuration diagnosis and repair tooling.
 
 ## Writing
 
-- Blog: https://blog.margrop.net
-- Portfolio: https://blog.margrop.net/career/
+- Technical Blog: [blog.margrop.net](https://blog.margrop.net)
+- Technical Portfolio: [blog.margrop.net/career](https://blog.margrop.net/career/)
 
-## Principles
+## Engineering Principles
 
-- Secrets stay outside repositories、logs and URLs.
-- Experiments are labeled as experiments，not presented as production scale.
-- Every automation path has an explicit permission boundary、failure mode and rollback path.
+- Reliability and maintainability are first-class requirements.
+- Prefer clear abstractions and explicit system boundaries.
+- Keep secrets outside repositories, logs, and URLs.
+- Distinguish experimental projects from production experience.
+- Design automation with explicit permission boundaries, failure handling, and rollback paths.
