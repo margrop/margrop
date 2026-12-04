@@ -30,7 +30,7 @@ I build reliable distributed systems, developer platforms, and AI-powered applic
 
 ## Featured Projects
 
-### [wrong-notebook](https://github.com/margrop/wrong-notebook) — AI-powered Learning Platform
+### [Pony AI Wrong Notebook (小马AI错题本)](https://github.com/margrop/wrong-notebook) — AI-powered Learning Platform
 
 [![Stars](https://img.shields.io/github/stars/margrop/wrong-notebook?logo=github)](https://github.com/margrop/wrong-notebook/stargazers)
 [![Release](https://img.shields.io/github/v/release/margrop/wrong-notebook?include_prereleases)](https://github.com/margrop/wrong-notebook/releases)
@@ -38,7 +38,7 @@ I build reliable distributed systems, developer platforms, and AI-powered applic
 
 An AI-powered, self-hosted learning platform for question recognition, explanations, knowledge tagging, practice generation, and learning progress tracking.
 
-智能错题本：从拍照识题、AI 讲解、知识点管理，到举一反三、组卷打印和掌握度跟踪的完整学习闭环。
+小马AI错题本：从拍照识题、AI 讲解、知识点管理，到举一反三、组卷打印和掌握度跟踪的完整学习闭环。
 
 Forked from [wttwins/wrong-notebook](https://github.com/wttwins/wrong-notebook), with extensive ongoing development and maintenance.
 
