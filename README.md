@@ -30,7 +30,7 @@ I build reliable distributed systems, developer platforms, and AI-powered applic
 
 ## Featured Projects
 
-### [Pony AI Wrong Notebook (小马错题本)](https://github.com/margrop/wrong-notebook) — AI-powered Learning Platform
+### [PonyNote (小马错题本)](https://github.com/margrop/wrong-notebook) — AI-powered Learning Platform
 
 [![Stars](https://img.shields.io/github/stars/margrop/wrong-notebook?logo=github)](https://github.com/margrop/wrong-notebook/stargazers)
 [![Release](https://img.shields.io/github/v/release/margrop/wrong-notebook?include_prereleases)](https://github.com/margrop/wrong-notebook/releases)
