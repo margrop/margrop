@@ -50,7 +50,7 @@ Engineering highlights:
 - Automated testing with Vitest and Playwright, security scanning with CodeQL, and continuous release workflows.
 - Continuous product iteration driven by real-world usage and community feedback.
 
-[Project Website](https://wrong-notebook.margrop.net/) · [Live Demo](https://wrong-notebook-demo.margrop.net) · [Releases](https://github.com/margrop/wrong-notebook/releases)
+[Project Website (ponynote.com)](https://www.ponynote.com/) ([wrong-notebook.margrop.net](https://wrong-notebook.margrop.net/)) · [Live Demo](https://wrong-notebook-demo.margrop.net) · [Releases](https://github.com/margrop/wrong-notebook/releases)
 
 ### [coding-plan-dashboard](https://github.com/margrop/coding-plan-dashboard)
 
